@@ -14,10 +14,10 @@ feature_row:
     title: "Franca Fraternali"
     url: /people/franca-fraternali
     excerpt: "Group Leader"
-  - image_path: /assets/images/people/JN-640x640.jpg
-    title: "Joseph Ng"
-    url: /people/joseph-ng
-    excerpt: "Post-Doc"
+#  - image_path: /assets/images/people/JN-640x640.jpg
+#    title: "Joseph Ng"
+#    url: /people/joseph-ng
+#    excerpt: "Post-Doc"
 #  - image_path: /assets/images/people/timir_weston-640x640.jpg
 #    title: "Timir Weston"
 #    url: /people/timir-weston
@@ -42,18 +42,18 @@ feature_row:
     title: "Julian Herrera Braga"
     url: /people/julian-herrera-braga
     excerpt: "PhD Student"
-  - image_path: /assets/images/people/shohei.jpg
-    title: "Shohei Yoshida"
-    url: /people/shohei-yoshida
-    excerpt: "PhD Student"
+#  - image_path: /assets/images/people/shohei.jpg
+#    title: "Shohei Yoshida"
+#    url: /people/shohei-yoshida
+#    excerpt: "PhD Student"
 #  - image_path: /assets/images/people/Caroline_Babisz.jpg
 #    title: "Caroline Babisz"
 #    url: /people/caroline-babisz
 #    excerpt: "PhD Student"
-  - image_path: /assets/images/people/lutecia_kcl.jpg
-    title: "Lutecia Servius"
-    url: /people/lutecia-servius
-    excerpt: "PhD Student"
+#  - image_path: /assets/images/people/lutecia_kcl.jpg
+#    title: "Lutecia Servius"
+#    url: /people/lutecia-servius
+#    excerpt: "PhD Student"
   - image_path: /assets/images/people/isabella_withnell.jpg
     title: "Isabella Withnell"
     url: /people/isabella-withnell
